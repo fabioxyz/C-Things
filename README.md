@@ -1,21 +1,37 @@
-# Projetos em C
+# C Projects
 
-Coleção de exercícios, jogos e pequenos utilitários desenvolvidos em C. O repositório funciona como portefólio de aprendizagem e espaço para experimentar conceitos da linguagem.
+A curated index of my C learning projects, from small terminal games to a customer management application.
 
-## Conteúdos
+**C · Programming fundamentals · Academic projects**
 
-- Jogos de terminal
-- Aplicações de gestão
-- Utilitários
-- Exercícios de lógica e estruturas de dados
+## Applications
 
-## Compilação
+| Project | What it explores |
+| --- | --- |
+| [Customer Management](https://github.com/fabioxyz/gestao-clientes-c) | Structs, enums, customer records, name search and binary persistence |
+| [Password Generator](https://github.com/fabioxyz/gerador-senhas-c) | Character arrays, batch generation and text-file output on Windows |
 
-Para compilar um ficheiro individual com GCC:
+## Terminal games
 
-```bash
-gcc nome_do_ficheiro.c -o programa
-./programa
-```
+| Project | What it explores |
+| --- | --- |
+| [Number Guessing](https://github.com/fabioxyz/adivinha-numero-c) | Loops, conditions and a ten-attempt game |
+| [Number Guessing · Levels](https://github.com/fabioxyz/adivinha-numero-niveis-c) | Five levels with decreasing attempt limits |
+| [Rock, Paper, Scissors](https://github.com/fabioxyz/pedra-papel-tesoura-c) | Five-round matches, statistics and a saved high score |
 
-Os requisitos específicos, quando existirem, são indicados junto de cada projeto.
+## Start here
+
+Open a project above for its source code, build instructions and current limitations. These are learning exercises, and some need compatibility or logic fixes before use.
+
+This repository is a navigation hub. Each project keeps its own code and history in the linked repository.
+
+<details>
+<summary>Earlier exercise</summary>
+
+[Sentence reversal](https://github.com/fabioxyz/C-Coisas) — an archived C exercise.
+
+</details>
+
+---
+
+[Back to my profile](https://github.com/fabioxyz)
